@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101923">
+  <meta name="description" content="El expediente 017: una aventura de misterio para jóvenes detectives.">
+  <title>Expediente 017 — El tesoro desaparecido</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Expediente 017 inicio"><span class="brand-mark">✦</span> ARCHIVO <b>017</b></a>
+    <div class="top-meta"><span class="live-dot"></span> CASO ABIERTO <span class="top-divider">/</span> <span id="header-clock">60:00</span></div>
+  </header>
+
+  <main id="app">
+    <section class="screen welcome active" id="welcome-screen">
+      <div class="eyebrow"><span>ARCHIVO CLASIFICADO</span><span>● NIVEL DE ACCESO: DETECTIVE</span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="case-number">CASO N.º 017 <span>—</span> 22 DIC 2026</div>
+          <h1>EL TESORO<br><em>DESAPARECIDO.</em></h1>
+          <p class="lead">Una caja misteriosa. Seis pruebas. Un secreto escondido en algún lugar de la casa.</p>
+          <p class="intro">Hace décadas, la detective Vera Niebla ocultó un pequeño tesoro y dejó un expediente para quien lograra resolver su último caso. Hoy, el expediente ha llegado a tus manos.</p>
+          <label class="field-label" for="player-name">IDENTIFICACIÓN DEL DETECTIVE</label>
+          <input id="player-name" maxlength="24" autocomplete="given-name" placeholder="Escribe tu nombre…">
+          <button class="primary" id="start-btn">ABRIR EXPEDIENTE <span>↗</span></button>
+          <p class="micro">Tu partida se guarda en este dispositivo.</p>
+        </div>
+        <div class="hero-art">
+          <div class="stamp">CONFIDENCIAL</div>
+          <div class="file-card">
+            <div class="file-top"><span>DEPARTAMENTO DE MISTERIOS</span><span>017-A</span></div>
+            <div class="magnifier">⌕</div>
+            <div class="file-sketch">✧</div>
+            <div class="redacted">████████████████</div>
+            <div class="file-bottom"><span>PRUEBAS: 06</span><span>ESTADO: SIN RESOLVER</span></div>
+          </div>
+          <div class="floating-note">«La respuesta<br>está más cerca<br>de lo que crees.»</div>
+          <div class="hero-coordinates">43°19' N — 1°59' O</div>
+        </div>
+      </div>
+      <div class="bottom-strip"><span>OBSERVA. PIENSA. DESCUBRE.</span><span>NO CONFÍES EN LA PRIMERA IMPRESIÓN.</span></div>
+    </section>
+
+    <section class="screen game" id="game-screen">
+      <div class="game-heading">
+        <div><div class="eyebrow">EXPEDIENTE 017 / INVESTIGACIÓN EN CURSO</div><h2 id="greeting">Hola, detective.</h2></div>
+        <div class="timer-box"><span>TIEMPO DE MISIÓN</span><strong id="timer">60:00</strong></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>PROGRESO DEL CASO</span><b id="progress-text">0 DE 6 PRUEBAS</b></div>
+        <div class="progress-track"><div id="progress-bar"></div></div>
+      </div>
+      <div class="game-layout">
+        <aside class="case-sidebar">
+          <div class="side-title">ARCHIVO DE PRUEBAS</div>
+          <div id="mission-list"></div>
+          <div class="sidebar-tip"><span>✦</span><p>Lee con atención. Algunas pistas están escondidas a plena vista.</p></div>
+        </aside>
+        <article class="challenge-panel">
+          <div class="challenge-top"><span id="challenge-tag">PRUEBA 01 / 06</span><span class="difficulty">●●○ NIVEL MEDIO</span></div>
+          <div class="challenge-icon" id="challenge-icon">⌁</div>
+          <h3 id="challenge-title">El mensaje cifrado</h3>
+          <p class="challenge-story" id="challenge-story"></p>
+          <div class="clue-card" id="challenge-content"></div>
+          <div class="answer-area">
+            <label class="field-label" for="answer-input">TU RESPUESTA</label>
+            <div class="answer-row"><input id="answer-input" placeholder="Escribe aquí tu respuesta…" autocomplete="off"><button id="check-btn" class="primary">COMPROBAR ↗</button></div>
+            <p id="feedback" class="feedback" aria-live="polite"></p>
+          </div>
+          <div class="challenge-actions"><button class="text-btn" id="hint-btn">☼ NECESITO UNA PISTA</button><span id="hint-count">PISTAS: 0/2</span></div>
+          <div class="hint-box hidden" id="hint-box"></div>
+          <div class="success-box hidden" id="success-box"><span>✓</span><div><b>PRUEBA SUPERADA</b><p id="success-message">Has conseguido una pista para el desenlace.</p></div></div>
+          <button class="primary next-btn hidden" id="next-btn">SIGUIENTE PRUEBA ↗</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="screen finale" id="final-screen">
+      <div class="eyebrow">ARCHIVO 017 / CASO RESUELTO</div>
+      <div class="final-symbol">✦</div>
+      <h1>CASO<br><em>CERRADO.</em></h1>
+      <p class="lead">Lo has conseguido, detective <strong id="final-name"></strong>.</p>
+      <p class="final-copy">Has seguido las pistas de Vera Niebla, has conectado las pruebas y has descubierto el secreto. Pero recuerda: el verdadero tesoro no era solo lo que había dentro de la caja… era la aventura para encontrarlo.</p>
+      <div class="result-grid"><div><span>TIEMPO EMPLEADO</span><b id="final-time">—</b></div><div><span>PISTAS UTILIZADAS</span><b id="final-hints">—</b></div><div><span>PRUEBAS SUPERADAS</span><b>06 / 06</b></div></div>
+      <div class="treasure-message"><span>✧ MENSAJE FINAL ✧</span><p>«Busca donde los libros descansan y las historias esperan. Allí, muy cerca, encontrarás tu recompensa.»</p></div>
+      <button class="primary" id="restart-btn">VOLVER A JUGAR ↻</button>
+      <p class="micro">¡Ahora busca el tesoro real en casa!</p>
+    </section>
+  </main>
+  <footer><span>ARCHIVO 017 © DEPARTAMENTO DE MISTERIOS</span><span>UNA AVENTURA PARA MENTES CURIOSAS</span></footer>
+  <script src="/game.js"></script>
+</body>
+</html>
