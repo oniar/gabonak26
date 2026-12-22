@@ -1,0 +1,210 @@
+{
+  "premio": "Granja eskola",
+  "kash": {
+    "nombre": "Kash",
+    "icono": "⚽",
+    "codigo": "47",
+    "misiones": [
+      {
+        "titulo": "Zelai nahasia",
+        "pregunta": "Zenbat futbol-baloi ⚽ daude? Zenbatu banan-banan.",
+        "dibujo": "⚽🏀⚾⚽🎾⚽🏀⚽⚾⚽🎾🏀⚽⚾⚽",
+        "respuesta": "7",
+        "pistas": [
+          "Begiratu ⚽ bakarrik.",
+          "Jarri hatza baloi bakoitzaren gainean.",
+          "6 baino bat gehiago."
+        ]
+      },
+      {
+        "titulo": "Entrenamendua",
+        "pregunta": "Eman 15 ukitu baloi bati (edo galtzerdi-bola bati) eta egin 10 salto.",
+        "dibujo": "⚽🏃",
+        "respuesta": "Eginda ✅",
+        "opciones": [
+          "Eginda ✅"
+        ],
+        "pistas": [
+          "Lasai, egin zure erritmoan.",
+          "Heldu bati eskatu laguntza.",
+          "Bukatzean, sakatu Eginda."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Bertan esertzen gara telebista ikusteko. Begiratu kuxin azpian. Bilatu txartela eta idatzi hitza.",
+        "dibujo": "🔎",
+        "respuesta": "TXERRIA",
+        "pistas": [
+          "Egongelan dago.",
+          "Biguna eta handia da.",
+          "Sofa da."
+        ]
+      },
+      {
+        "titulo": "Arbitroaren begia",
+        "pregunta": "Zein ez da baloi bat?",
+        "dibujo": "⚽ 🏀 🎾 🥚",
+        "respuesta": "🥚",
+        "opciones": [
+          "⚽",
+          "🏀",
+          "🎾",
+          "🥚"
+        ],
+        "pistas": [
+          "Zeinek ez du botatzen?",
+          "Hautsi egin daiteke.",
+          "Arrautza da."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Oinak babesten ditugu. Gordetzen diren lekuan begiratu. Bilatu txartela eta idatzi hitza.",
+        "dibujo": "🔎",
+        "respuesta": "ZALDIA",
+        "pistas": [
+          "Kalera ateratzeko janzten dira.",
+          "Zapatilak dira.",
+          "Oinetako-lekua."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Barrutik hotza naiz eta janaria gordetzen dut. Bilatu nire ondoan eta idatzi txarteleko hitza.",
+        "dibujo": "🔎",
+        "respuesta": "BEHIA",
+        "pistas": [
+          "Sukaldean dago.",
+          "Atea du eta barruan esnea.",
+          "Hozkailua da."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Orri asko ditut eta istorioak kontatzen ditut. Bilatu txartela eta idatzi hitza.",
+        "dibujo": "🔎",
+        "respuesta": "AHATEA",
+        "pistas": [
+          "Irakurtzeko naiz.",
+          "Apalean egoten naiz.",
+          "Liburuak dira."
+        ]
+      },
+      {
+        "titulo": "Azken jaurtiketa",
+        "pregunta": "Taldeak 3 gol sartu ditu lehen zatian, eta bigarrenean bikoitza. Zenbat gol guztira?",
+        "dibujo": "🥅",
+        "respuesta": "9",
+        "pistas": [
+          "Bikoitza: bi aldiz.",
+          "Bigarren zatian 6 gol.",
+          "3 + 6"
+        ]
+      }
+    ]
+  },
+  "inyat": {
+    "nombre": "Inyat",
+    "icono": "👟",
+    "codigo": "29",
+    "misiones": [
+      {
+        "titulo": "Desfile sekretua",
+        "pregunta": "Zer dator ondoren? Aukeratu.",
+        "dibujo": "👗👟👟👒👗👟👟 ?",
+        "respuesta": "👒",
+        "opciones": [
+          "👗",
+          "👟",
+          "👒"
+        ],
+        "pistas": [
+          "Segida errepikatu egiten da.",
+          "Lau jantziko taldea da.",
+          "Buruan janzten da."
+        ]
+      },
+      {
+        "titulo": "Pasarela",
+        "pregunta": "Jantzi hiru osagarri, egin desfilea pasilloan joan-etorri bi aldiz eta egin 10 salto.",
+        "dibujo": "🧢🧣🕶️",
+        "respuesta": "Eginda ✅",
+        "opciones": [
+          "Eginda ✅"
+        ],
+        "pistas": [
+          "Lasai, egin zure erritmoan.",
+          "Heldu bati eskatu laguntza.",
+          "Bukatzean, sakatu Eginda."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Gauean burua nire gainean jartzen duzu. Begiratu nire azpian. Bilatu txartela eta idatzi hitza.",
+        "dibujo": "🔎",
+        "respuesta": "UNTXIA",
+        "pistas": [
+          "Logelan dago.",
+          "Biguna da.",
+          "Burkoa da."
+        ]
+      },
+      {
+        "titulo": "Oilategiko kontuak",
+        "pregunta": "4 oilo daude eta bakoitzak 2 arrautza jarri ditu. Zenbat arrautza guztira?",
+        "dibujo": "🐔🐔🐔🐔",
+        "respuesta": "8",
+        "pistas": [
+          "2 + 2 + …",
+          "Lau aldiz bi.",
+          "4 × 2"
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Lau hanka ditut baina ez naiz ibiltzen. Nire gainean esertzen zara. Bilatu txartela eta idatzi hitza.",
+        "dibujo": "🔎",
+        "respuesta": "ASTOA",
+        "pistas": [
+          "Etxean bat baino gehiago daude.",
+          "Mahaiaren ondoan egoten da.",
+          "Aulkia da. Begiratu azpian."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Niri begiratzen didazunean, zeure burua ikusten duzu. Bilatu nire ondoan eta idatzi txarteleko hitza.",
+        "dibujo": "🔎",
+        "respuesta": "ARDIA",
+        "pistas": [
+          "Jantzita nola zauden ikusteko erabiltzen da.",
+          "Komunean edo logelan egoten da.",
+          "Ispilua da."
+        ]
+      },
+      {
+        "titulo": "Ezkutuko txartela",
+        "pregunta": "Etxera sartzeko ireki behar nauzu. Bilatu txartela eta idatzi hitza.",
+        "dibujo": "🔎",
+        "respuesta": "AHUNTZA",
+        "pistas": [
+          "Heldulekua dut.",
+          "Sarreran nago.",
+          "Sarrerako atea da."
+        ]
+      },
+      {
+        "titulo": "Hizki nahasiak",
+        "pregunta": "Ordenatu hizkiak. Baserriko animalia bat da, eta arrautzak jartzen ditu.",
+        "dibujo": "L A O I O",
+        "respuesta": "OILOA",
+        "pistas": [
+          "O hizkiaz hasten da.",
+          "OI…",
+          "OILO…"
+        ]
+      }
+    ]
+  }
+}
