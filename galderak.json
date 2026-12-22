@@ -6,100 +6,103 @@
     "codigo": "47",
     "misiones": [
       {
-        "titulo": "Zelai nahasia",
-        "pregunta": "Zenbat futbol-baloi ⚽ daude? Zenbatu banan-banan.",
-        "dibujo": "⚽🏀⚾⚽🎾⚽🏀⚽⚾⚽🎾🏀⚽⚾⚽",
-        "respuesta": "7",
+        "titulo": "Zuloaren enigma",
+        "pregunta": "Zenbat eta gehiago kendu, orduan eta handiagoa da. Zer da?",
+        "dibujo": "Lur-zati bat, pala bat eta zulo erraldoi bat, mutil bat barrura begira.",
+        "respuesta": "Zuloa",
         "pistas": [
-          "Begiratu ⚽ bakarrik.",
-          "Jarri hatza baloi bakoitzaren gainean.",
-          "6 baino bat gehiago."
+          "Lurrean aurki dezakezu, eta pala batekin egiten da.",
+          "Hutsik dago, baina handitzen doa."
         ]
       },
       {
-        "titulo": "Entrenamendua",
-        "pregunta": "Eman 15 ukitu baloi bati (edo galtzerdi-bola bati) eta egin 10 salto.",
-        "dibujo": "⚽🏃",
-        "respuesta": "Eginda ✅",
-        "opciones": [
-          "Eginda ✅"
-        ],
+        "titulo": "Hitz nahasia",
+        "pregunta": "Letra hauek nahastuta daude: L-A-T-I-P-O. Zein hitz sortzen dute? Futbolean erabiltzen da!",
+        "dibujo": "Letra-kuboak airean dantzan, eta erdian baloi bat.",
+        "respuesta": "PILOTA",
         "pistas": [
-          "Lasai, egin zure erritmoan.",
-          "Heldu bati eskatu laguntza.",
-          "Bukatzean, sakatu Eginda."
+          "Lau hanka dituena ez da, baina jo egiten da.",
+          "Hasierako letra P da."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Bertan esertzen gara telebista ikusteko. Begiratu kuxin azpian. Bilatu txartela eta idatzi hitza.",
-        "dibujo": "🔎",
-        "respuesta": "TXERRIA",
+        "titulo": "Zenbaki-erronka",
+        "pregunta": "Brawl Starsen partida batean 7 trofeo dituzu. Hurrengo partida irabazi eta 5 gehiago lortzen dituzu, eta ondoren beste batean 2 galtzen dituzu. Zenbat trofeo dituzu?",
+        "dibujo": "Kopa dirdiratsuak ilaran, batzuk gora eta beste batzuk behera doazela.",
+        "respuesta": "10",
         "pistas": [
-          "Egongelan dago.",
-          "Biguna eta handia da.",
-          "Sofa da."
+          "Lehenengo gehitu behar duzu.",
+          "7 + 5 = 12. Gero bi kendu."
         ]
       },
       {
-        "titulo": "Arbitroaren begia",
-        "pregunta": "Zein ez da baloi bat?",
-        "dibujo": "⚽ 🏀 🎾 🥚",
-        "respuesta": "🥚",
-        "opciones": [
-          "⚽",
-          "🏀",
-          "🎾",
-          "🥚"
-        ],
+        "titulo": "Gauean argitzen duena",
+        "pregunta": "Gauez zerua argitzen dut, eta forma aldatzen dut egunetik egunera: batzuetan borobila, beste batzuetan 'C' bat. Zer naiz?",
+        "dibujo": "Zeru ilun bat izarrez beteta, eta ilargiaren faseak ilaran.",
+        "respuesta": "Ilargia",
         "pistas": [
-          "Zeinek ez du botatzen?",
-          "Hautsi egin daiteke.",
-          "Arrautza da."
+          "Lurraren inguruan biratzen dut.",
+          "Eguzkia ez naiz, baina haren argia islatzen dut."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Oinak babesten ditugu. Gordetzen diren lekuan begiratu. Bilatu txartela eta idatzi hitza.",
-        "dibujo": "🔎",
-        "respuesta": "ZALDIA",
+        "titulo": "Brawl Stars: hasierako laguna",
+        "pregunta": "Brawl Starsen, jokalari berri guztiek hasieran duten borrokalaria da, eta eskopeta batekin tiro egiten du. Nor da?",
+        "dibujo": "Neska bat ile moreekin eta eskopeta handi batekin, irribarretsu.",
+        "respuesta": "Shelly",
         "pistas": [
-          "Kalera ateratzeko janzten dira.",
-          "Zapatilak dira.",
-          "Oinetako-lekua."
+          "Hasierako borrokalaria da, denek dutena.",
+          "Izena S letraz hasten da eta 'Sh' soinuarekin."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Barrutik hotza naiz eta janaria gordetzen dut. Bilatu nire ondoan eta idatzi txarteleko hitza.",
-        "dibujo": "🔎",
-        "respuesta": "BEHIA",
+        "titulo": "Pertsona askoren gauza",
+        "pregunta": "Zurea da, baina besteek zuk baino gehiago erabiltzen dute. Zer da?",
+        "dibujo": "Mutil bat eta inguruan lagunak, denek haren bila deika.",
+        "respuesta": "Zure izena",
         "pistas": [
-          "Sukaldean dago.",
-          "Atea du eta barruan esnea.",
-          "Hozkailua da."
+          "Jaiotzean ematen dizute.",
+          "Besteek deitzen zaituzte horrekin."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Orri asko ditut eta istorioak kontatzen ditut. Bilatu txartela eta idatzi hitza.",
-        "dibujo": "🔎",
-        "respuesta": "AHATEA",
+        "titulo": "Planeta gorria",
+        "pregunta": "Zein planeta da 'gorria' deitua, eta zientzialariek bertan bizitzeko bidaia egiteko asmoa dute?",
+        "dibujo": "Planeta gorri bat, zeruan txiki-txikia, eta ibilgailu txiki bat gainean.",
+        "respuesta": "Marte",
         "pistas": [
-          "Irakurtzeko naiz.",
-          "Apalean egoten naiz.",
-          "Liburuak dira."
+          "Lurretik hurbil dagoen planeta bat da, Eguzkitik laugarrena.",
+          "M letraz hasten da eta bost letra ditu."
         ]
       },
       {
-        "titulo": "Azken jaurtiketa",
-        "pregunta": "Taldeak 3 gol sartu ditu lehen zatian, eta bigarrenean bikoitza. Zenbat gol guztira?",
-        "dibujo": "🥅",
-        "respuesta": "9",
+        "titulo": "Alderantzizko magia",
+        "pregunta": "Esan alderantziz 'OLATA' hitza. Zein hitz berria sortzen da?",
+        "dibujo": "Olatu bat, ispilu baten aurrean, bere isla alderantziz ikusten.",
+        "respuesta": "ATALO",
         "pistas": [
-          "Bikoitza: bi aldiz.",
-          "Bigarren zatian 6 gol.",
-          "3 + 6"
+          "Atzetik aurrera irakurri behar duzu.",
+          "Hasierako letra A da."
+        ]
+      },
+      {
+        "titulo": "Uda goxoa",
+        "pregunta": "Hotza naiz, gozoa naiz, kono batean edo kopa batean jaten nauzu, eta eguzkitan urtzen naiz. Zer naiz?",
+        "dibujo": "Izozki handi bat hiru kolorekin, eta tanta batzuk erortzen.",
+        "respuesta": "Izozkia",
+        "pistas": [
+          "Udan jaten da, batez ere.",
+          "Txokolatezkoa, bainilazkoa edo marrubizkoa izan daiteke."
+        ]
+      },
+      {
+        "titulo": "Ura eta bere hiru aurpegiak",
+        "pregunta": "Urak hiru egoera ditu: izotza, ura eta lurruna. Zein egoeratan dago ura sendagai batean sartzen dugunean dutxa bero batean ikusten dugun lainoan?",
+        "dibujo": "Dutxa bat, lurrun-hodei bat ispiluan, eta izotz-kubo bat ondoan.",
+        "respuesta": "Lurruna (gas egoeran)",
+        "pistas": [
+          "Beroak ura aldatzen du.",
+          "Ispilua lainotzen du."
         ]
       }
     ]
