@@ -12,7 +12,7 @@ module.exports = async (req, res) => {
   try {
     if (req.method === 'POST') {
       const { nor, n } = req.body || {};
-      if (!['kash', 'inyat'].includes(nor) || ![0, 1, 2, 3].includes(n)) return res.status(400).json({});
+      if (!['kash', 'inyat'].includes(nor) || !(Number.isInteger(n) && n >= 0 && n <= 8)) return res.status(400).json({});
       await redis(['SET', 'baserri:' + nor, n, 'EX', 604800]);
       return res.json({ ok: true });
     }

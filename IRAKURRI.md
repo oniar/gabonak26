@@ -13,11 +13,13 @@ Sin este paso el juego funciona igual, pero cada uno no ve el avance del otro.
 - Kash: https://TU-PROYECTO.vercel.app/kash
 - Inyat: https://TU-PROYECTO.vercel.app/inyat
 
-## 4. Tarjetas para esconder antes de jugar
-- En la nevera (por fuera): **BEHIA** (para Kash)
-- Junto a un espejo: **ARDIA** (para Inyat)
+## 4. Tarjetas para esconder
+Kash: TXERRIA (bajo un cojín del sofá), ZALDIA (con los zapatos), BEHIA (nevera, por fuera), AHATEA (entre los libros).
+Inyat: UNTXIA (bajo la almohada), ASTOA (bajo una silla), ARDIA (junto a un espejo), AHUNTZA (puerta de entrada).
 
 ## Soluciones (solo para ti)
-Kash: 7, BEHIA, 9. Inyat: 👒, ARDIA, OILOA. Código final: 4729.
+Kash: 7, Eginda, TXERRIA, 🥚, ZALDIA, BEHIA, AHATEA, 9.
+Inyat: 👒, Eginda, UNTXIA, 8, ASTOA, ARDIA, AHUNTZA, OILOA.
+Código final: 4729.
 
 Antes de jugar, haz una partida de prueba y pulsa "Hasi berriro" en los dos dispositivos.

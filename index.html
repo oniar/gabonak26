@@ -25,19 +25,40 @@ inyat:{izena:'Inyat',ikur:'👟',kodea:'29',misio:[
  {t:'Desfile sekretua',q:'Zer dator ondoren? Aukeratu.',ik:'👗👟👟👒👗👟👟 ?',a:'👒',op:['👗','👟','👒'],p:['Segida errepikatu egiten da.','Lau jantziko taldea da.','Buruan janzten da.']},
  {t:'Ezkutuko txartela',q:'Niri begiratzen didazunean, zeure burua ikusten duzu. Bilatu nire ondoan eta idatzi txarteleko hitza.',ik:'🔎',a:'ARDIA',p:['Jantzita nola zauden ikusteko erabiltzen da.','Komunean edo logelan egoten da.','Ispilua da.']},
  {t:'Hizki nahasiak',q:'Ordenatu hizkiak. Baserriko animalia bat da, eta arrautzak jartzen ditu.',ik:'L A O I O',a:'OILOA',p:['O hizkiaz hasten da.','OI…','OILO…']}]}};
+
+// Misio gehigarriak
+const S=(q,a,p)=>({t:'Ezkutuko txartela',q:q+' Bilatu txartela eta idatzi hitza.',ik:'🔎',a,p});
+const E=(t,q,ik)=>({t,q,ik,a:'Eginda ✅',op:['Eginda ✅'],p:['Lasai, egin zure erritmoan.','Heldu bati eskatu laguntza.','Bukatzean, sakatu Eginda.']});
+const K=DET.kash.misio,I=DET.inyat.misio;
+DET.kash.misio=[K[0],
+E('Entrenamendua','Eman 15 ukitu baloi bati (edo galtzerdi-bola bati) eta egin 10 salto.','⚽🏃'),
+S('Bertan esertzen gara telebista ikusteko. Begiratu kuxin azpian.','TXERRIA',['Egongelan dago.','Biguna eta handia da.','Sofa da.']),
+{t:'Arbitroaren begia',q:'Zein ez da baloi bat?',ik:'⚽ 🏀 🎾 🥚',a:'🥚',op:['⚽','🏀','🎾','🥚'],p:['Zeinek ez du botatzen?','Hautsi egin daiteke.','Arrautza da.']},
+S('Oinak babesten ditugu. Gordetzen diren lekuan begiratu.','ZALDIA',['Kalera ateratzeko janzten dira.','Zapatilak dira.','Oinetako-lekua.']),
+K[1],
+S('Orri asko ditut eta istorioak kontatzen ditut.','AHATEA',['Irakurtzeko naiz.','Apalean egoten naiz.','Liburuak dira.']),
+K[2]];
+DET.inyat.misio=[I[0],
+E('Pasarela','Jantzi hiru osagarri, egin desfilea pasilloan joan-etorri bi aldiz eta egin 10 salto.','🧢🧣🕶️'),
+S('Gauean burua nire gainean jartzen duzu. Begiratu nire azpian.','UNTXIA',['Logelan dago.','Biguna da.','Burkoa da.']),
+{t:'Oilategiko kontuak',q:'4 oilo daude eta bakoitzak 2 arrautza jarri ditu. Zenbat arrautza guztira?',ik:'🐔🐔🐔🐔',a:'8',p:['2 + 2 + …','Lau aldiz bi.','4 × 2']},
+S('Lau hanka ditut baina ez naiz ibiltzen. Nire gainean esertzen zara.','ASTOA',['Etxean bat baino gehiago daude.','Mahaiaren ondoan egoten da.','Aulkia da. Begiratu azpian.']),
+I[1],
+S('Etxera sartzeko ireki behar nauzu.','AHUNTZA',['Heldulekua dut.','Sarreran nago.','Sarrerako atea da.']),
+I[2]];
 const q=new URLSearchParams(location.search),nor=location.pathname.slice(1)||q.get('j'),d=DET[nor],m=document.getElementById('m');
 const lortu=k=>{try{return+localStorage.getItem('bs-'+k)||0}catch{return 0}},gorde=(k,v)=>{try{localStorage.setItem('bs-'+k,v)}catch{}};
 let n=d?lortu(nor):0,pista=0,laguna=null,sync=false,amaitu=d&&lortu(nor+'-fin');
 async function api(body){try{const r=await fetch('/api/egoera',body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});if(!r.ok)throw 0;sync=true;return await r.json()}catch{sync=false;return null}}
 async function eguneratu(){if(!d)return;await api({nor,n});const e=await api();const o=nor=='kash'?'inyat':'kash';if(e)laguna=e[o];egoera()}
-function egoera(){const el=document.getElementById('lag');if(!el)return;const o=DET[nor=='kash'?'inyat':'kash'];el.textContent=sync?`${o.ikur} ${o.izena}: ${laguna||0}/3 misio eginda`:`Galdetu ${o.izena}-(r)i nola doan.`}
+function egoera(){const el=document.getElementById('lag');if(!el)return;const o=DET[nor=='kash'?'inyat':'kash'];el.textContent=sync?`${o.ikur} ${o.izena}: ${laguna||0}/${DET.kash.misio.length} misio eginda`:`Galdetu ${o.izena}-(r)i nola doan.`}
 function marraztu(){
 if(!d){m.innerHTML=`<h1>Baserri sekretua operazioa</h1><p>Bi detektibe. Bi gailu. Misio bat: <b>bi sarrerak</b> lortzea.</p>${Object.entries(DET).map(([k,v])=>`<a class="b" href="?j=${k}">${v.ikur} ${v.izena} naiz</a>`).join('')}`;return}
 document.body.className=nor;
 if(amaitu){m.innerHTML=`<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash,DET.inyat].map(x=>`<div class="sarrera">🎟️ ${SARIA}<br>Sarrera bat: ${x.izena}</div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div><button class="lau" id="be">Hasi berriro</button>`;
 document.getElementById('be').onclick=async()=>{if(!document.getElementById('be').dataset.z){be.dataset.z=1;be.textContent='Sakatu berriro ziurtatzeko';return}gorde(nor,0);gorde(nor+'-fin',0);await api({nor,n:0});location.reload()};return}
 const x=d.misio[n];
-let h=`<h1>${d.ikur} ${d.izena} detektibea</h1><div class="bidea">${[0,1,2].map(i=>`<i class="${i<n?'on':''}"></i>`).join('')}</div><p id="lag"></p>`;
+let h=`<h1>${d.ikur} ${d.izena} detektibea</h1><div class="bidea">${d.misio.map((_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}</div><p id="lag"></p>`;
 if(x)h+=`<div class="txartela"><h2>${x.t}</h2><p>${x.q}</p><div class="ik">${x.ik}</div>${x.op?x.op.map(o=>`<button class="lau op">${o}</button>`).join(''):`<input id="er" aria-label="Erantzuna" placeholder="Erantzuna" autocomplete="off"><button id="ok">Egiaztatu</button>`}<p id="msg" role="status"></p><button class="lau" id="pi">Pista bat behar dut</button></div>`;
 else h+=`<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu zure lagunarekin. Sartu lau zenbakiak: <b>lehenik Kashenak</b>, gero Inyatenak.</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
 m.innerHTML=h;egoera();
