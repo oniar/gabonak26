@@ -226,7 +226,7 @@
             }
             document.body.className = nor;
             if (amaitu) {
-                m.innerHTML = `<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash, DET.inyat].map(x => `<div class="sarrera">🎟️ ${SARIA}<br>Gidari batekin ibilbidea egingo duzue, animaliekin jolastuko zarete eta amaieran bertako pintxo goxo bat jango duzue! :<b> ${x.izena}</b></div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div>`;
+                m.innerHTML = `<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash, DET.inyat].map(x => `<div class="sarrera">🎟️ <b></b>${SARIA}</b><br>Gidari batekin ibilbidea egingo duzue, animaliekin jolastuko zarete eta amaieran bertako pintxo goxo bat jango duzue!<b> ${x.izena}</b></div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div>`;
                 return;
             }
             const x = d.misio[n];
