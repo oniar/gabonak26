@@ -1,273 +1,46 @@
-<!doctype html>
-<html lang="eu">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Baserri sekretua operazioa</title>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap"
-          rel="stylesheet">
+<!doctype html><html lang="eu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Baserri sekretua operazioa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
     <style>
-        :root {
-            --a: #1f6b45;
-            --f: #e8f3df;
-            --i: #17261c
-        }
-
-        body.kash {
-            --a: #1746b5;
-            --f: #e3ecff
-        }
-
-        body.inyat {
-            --a: #9b1d6a;
-            --f: #fde6f3
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        body {
-            margin: 0;
-            background: var(--f);
-            color: var(--i);
-            font: 500 1.2rem/1.5 'Bricolage Grotesque', system-ui, sans-serif
-        }
-
-        main {
-            max-width: 30rem;
-            margin: auto;
-            padding: 1.2rem
-        }
-
-        h1 {
-            font-weight: 800;
-            font-size: 2.2rem;
-            line-height: 1.05;
-            color: var(--a)
-        }
-
-        .bidea {
-            display: flex;
-            gap: 6px
-        }
-
-        .bidea i {
-            flex: 1;
-            height: 14px;
-            border-radius: 9px;
-            background: #0002
-        }
-
-        .bidea i.on {
-            background: var(--a)
-        }
-
-        .txartela {
-            background: #fff;
-            border: 3px solid var(--a);
-            border-radius: 20px;
-            padding: 1.2rem;
-            margin: 1rem 0
-        }
-
-        .ik {
-            font-size: 2rem;
-            letter-spacing: .15em;
-            word-break: break-all
-        }
-
-        button, input, a.b {
-            font: inherit;
-            width: 100%;
-            min-height: 56px;
-            border-radius: 14px;
-            border: 3px solid var(--a);
-            margin-top: .6rem;
-            padding: .5rem
-        }
-
-        button, a.b {
-            display: block;
-            background: var(--a);
-            color: #fff;
-            font-weight: 800;
-            cursor: pointer;
-            text-align: center;
-            text-decoration: none
-        }
-
-        button.lau {
-            background: #fff;
-            color: var(--a)
-        }
-
-        input {
-            text-align: center;
-            text-transform: uppercase
-        }
-
-        :focus-visible {
-            outline: 4px solid #f4b400
-        }
-
-        .kodea {
-            font-size: 4rem;
-            font-weight: 800;
-            text-align: center;
-            color: var(--a)
-        }
-
-        .sarrera {
-            border: 4px dashed var(--a);
-            background: #ffe27a;
-            border-radius: 18px;
-            padding: 1rem;
-            margin: 1rem 0;
-            text-align: center;
-            font-weight: 800
-        }
-    </style>
-</head>
-<body>
-<main id="m"></main>
-<script>
-    (async () => {
-        let J;
-        try {
-            const r = await fetch('/galderak.json', {cache: 'no-store'});
-            J = await r.json()
-        } catch {
-            document.getElementById('m').textContent = 'Errorea galderak.json fitxategian. Berrikusi komak eta komatxoak.';
-            return
-        }
-        const SARIA = J.premio, DET = {};
-        for (const k of ['kash', 'inyat']) {
-            const d = J[k];
-            DET[k] = {
-                izena: d.nombre,
-                ikur: d.icono,
-                kodea: d.codigo,
-                misio: d.misiones.map(x => ({
-                    t: x.titulo,
-                    q: x.pregunta,
-                    ik: x.dibujo || '',
-                    a: String(x.respuesta),
-                    op: x.opciones,
-                    p: x.pistas
-                }))
-            }
-        }
-        const q = new URLSearchParams(location.search), nor = location.pathname.slice(1) || q.get('j'), d = DET[nor],
-            m = document.getElementById('m');
-        const lortu = k => {
-            try {
-                return +localStorage.getItem('bs-' + k) || 0
-            } catch {
-                return 0
-            }
-        }, gorde = (k, v) => {
-            try {
-                localStorage.setItem('bs-' + k, v)
-            } catch {
-            }
-        };
-        let n = d ? lortu(nor) : 0, pista = 0, laguna = null, sync = false, amaitu = d && lortu(nor + '-fin');
-
-        async function api(body) {
-            try {
-                const r = await fetch('/api/egoera', body ? {
-                    method: 'POST',
-                    headers: {'Content-Type': 'application/json'},
-                    body: JSON.stringify(body)
-                } : {cache: 'no-store'});
-                if (!r.ok) throw 0;
-                sync = true;
-                return await r.json()
-            } catch {
-                sync = false;
-                return null
-            }
-        }
-
-        async function eguneratu() {
-            if (!d) return;
-            await api({nor, n});
-            const e = await api();
-            const o = nor == 'kash' ? 'inyat' : 'kash';
-            if (e) laguna = e[o];
-            egoera()
-        }
-
-        function egoera() {
-            const el = document.getElementById('lag');
-            if (!el) return;
-            const o = DET[nor == 'kash' ? 'inyat' : 'kash'];
-            el.textContent = sync ? `${o.ikur} ${o.izena}: ${laguna || 0}/${o.misio.length} misio eginda` : `Galdetu ${o.izena}-(r)i nola doan.`
-        }
-
-        function marraztu() {
-            if (!d) {
-                m.innerHTML = `<h1>Baserri sekretua operazioa</h1><p>Bi detektibe. Bi gailu. Misio bat: <b>bi sarrerak</b> lortzea.</p>${Object.entries(DET).map(([k, v]) => `<a class="b" href="?j=${k}">${v.ikur} ${v.izena} naiz</a>`).join('')}`;
-                return
-            }
-            document.body.className = nor;
-            if (amaitu) {
-                m.innerHTML = `<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash, DET.inyat].map(x => `<div class="sarrera">🎟️ ${SARIA}<br>Sarrera bat: ${x.izena}</div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div><button class="lau" id="be">Hasi berriro</button>`;
-                document.getElementById('be').onclick = async () => {
-                    if (!document.getElementById('be').dataset.z) {
-                        be.dataset.z = 1;
-                        be.textContent = 'Sakatu berriro ziurtatzeko';
-                        return
-                    }
-                    gorde(nor, 0);
-                    gorde(nor + '-fin', 0);
-                    await api({nor, n: 0});
-                    location.reload()
-                };
-                return
-            }
-            const x = d.misio[n];
-            let h = `<h1>${d.ikur} ${d.izena} detektibea</h1><div class="bidea">${d.misio.map((_, i) => `<i class="${i < n ? 'on' : ''}"></i>`).join('')}</div><p id="lag"></p>`;
-            if (x) h += `<div class="txartela"><h2>${x.t}</h2><p>${x.q}</p><div class="ik">${x.ik}</div>${x.op ? x.op.map(o => `<button class="lau op">${o}</button>`).join('') : `<input id="er" aria-label="Erantzuna" placeholder="Erantzuna" autocomplete="off"><button id="ok">Egiaztatu</button>`}<p id="msg" role="status"></p><button class="lau" id="pi">Pista bat behar dut</button></div>`;
-            else h += `<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu zure lagunarekin. Sartu lau zenbakiak: <b>lehenik Kashenak</b>, gero Inyatenak.</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
-            m.innerHTML = h;
-            egoera();
-            const epaitu = v => {
-                if (v.trim().toUpperCase() !== (x ? x.a.trim().toUpperCase() : DET.kash.kodea + DET.inyat.kodea)) {
-                    msg.textContent = 'Ia-ia! Saiatu berriro.';
-                    return
-                }
-                if (x) {
-                    n++;
-                    pista = 0;
-                    gorde(nor, n)
-                } else {
-                    amaitu = 1;
-                    gorde(nor + '-fin', 1)
-                }
-                marraztu();
-                eguneratu()
-            };
-            const msg = document.getElementById('msg'), ok = document.getElementById('ok'),
-                er = document.getElementById('er'), pi = document.getElementById('pi');
-            if (ok) {
-                ok.onclick = () => epaitu(er.value);
-                er.onkeydown = e => {
-                    if (e.key == 'Enter') ok.click()
-                }
-            }
-            m.querySelectorAll('.op').forEach(b => b.onclick = () => epaitu(b.textContent));
-            if (pi) pi.onclick = () => {
-                msg.textContent = '💡 ' + x.p[pista];
-                pista = Math.min(pista + 1, 2)
-            }
-        }
-
-        marraztu();
-        eguneratu();
-        setInterval(eguneratu, 8000);
+        :root{--a:#1f6b45;--f:#e8f3df;--i:#17261c}
+        body.kash{--a:#1746b5;--f:#e3ecff}body.inyat{--a:#9b1d6a;--f:#fde6f3}
+        *{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--i);font:500 1.2rem/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+        main{max-width:30rem;margin:auto;padding:1.2rem}h1{font-weight:800;font-size:2.2rem;line-height:1.05;color:var(--a)}
+        .bidea{display:flex;gap:6px}.bidea i{flex:1;height:14px;border-radius:9px;background:#0002}.bidea i.on{background:var(--a)}
+        .txartela{background:#fff;border:3px solid var(--a);border-radius:20px;padding:1.2rem;margin:1rem 0}
+        .ik{font-size:2rem;letter-spacing:.15em;word-break:break-all}
+        button,input,a.b{font:inherit;width:100%;min-height:56px;border-radius:14px;border:3px solid var(--a);margin-top:.6rem;padding:.5rem}
+        button,a.b{display:block;background:var(--a);color:#fff;font-weight:800;cursor:pointer;text-align:center;text-decoration:none}
+        button.lau{background:#fff;color:var(--a)}input{text-align:center;text-transform:uppercase}
+        :focus-visible{outline:4px solid #f4b400}.kodea{font-size:4rem;font-weight:800;text-align:center;color:var(--a)}
+        .sarrera{border:4px dashed var(--a);background:#ffe27a;border-radius:18px;padding:1rem;margin:1rem 0;text-align:center;font-weight:800}
+    </style></head><body><main id="m"></main><script>
+    (async()=>{
+        let J;try{const r=await fetch('/galderak.json',{cache:'no-store'});J=await r.json()}catch{document.getElementById('m').textContent='Errorea galderak.json fitxategian. Berrikusi komak eta komatxoak.';return}
+        const SARIA=J.premio,DET={};
+        for(const k of ['kash','inyat']){const d=J[k];DET[k]={izena:d.nombre,ikur:d.icono,kodea:d.codigo,misio:d.misiones.map(x=>({t:x.titulo,q:x.pregunta,ik:x.dibujo||'',a:String(x.respuesta),op:x.opciones,p:x.pistas}))}}
+        const q=new URLSearchParams(location.search),nor=location.pathname.slice(1)||q.get('j'),d=DET[nor],m=document.getElementById('m');
+        const lortu=k=>{try{return+localStorage.getItem('bs-'+k)||0}catch{return 0}},gorde=(k,v)=>{try{localStorage.setItem('bs-'+k,v)}catch{}};
+        if(d&&q.get('berria')){gorde(nor,0);gorde(nor+'-fin',0);q.delete('berria');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:''))}
+        let n=d?lortu(nor):0,pista=0,laguna=null,sync=false,amaitu=d&&lortu(nor+'-fin');
+        async function api(body){try{const r=await fetch('/api/egoera',body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{cache:'no-store'});if(!r.ok)throw 0;sync=true;return await r.json()}catch{sync=false;return null}}
+        async function eguneratu(){if(!d)return;await api({nor,n});const e=await api();const o=nor=='kash'?'inyat':'kash';if(e)laguna=e[o];egoera()}
+        function egoera(){const el=document.getElementById('lag');if(!el)return;const o=DET[nor=='kash'?'inyat':'kash'];el.textContent=sync?`${o.ikur} ${o.izena}: ${laguna||0}/${o.misio.length} misio eginda`:`Galdetu ${o.izena}-(r)i nola doan.`}
+        function marraztu(){
+            if(!d){m.innerHTML=`<h1>Baserri sekretua operazioa</h1><p>Bi detektibe. Bi gailu. Misio bat: <b>bi sarrerak</b> lortzea.</p>${Object.entries(DET).map(([k,v])=>`<a class="b" href="?j=${k}">${v.ikur} ${v.izena} naiz</a>`).join('')}`;return}
+            document.body.className=nor;
+            if(amaitu){m.innerHTML=`<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash,DET.inyat].map(x=>`<div class="sarrera">🎟️ ${SARIA}<br>Sarrera bat: ${x.izena}</div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div><button class="lau" id="be">Hasi berriro</button>`;
+                document.getElementById('be').onclick=async()=>{if(!document.getElementById('be').dataset.z){be.dataset.z=1;be.textContent='Sakatu berriro ziurtatzeko';return}gorde(nor,0);gorde(nor+'-fin',0);await api({nor,n:0});location.reload()};return}
+            const x=d.misio[n];
+            let h=`<h1>${d.ikur} ${d.izena} detektibea</h1><div class="bidea">${d.misio.map((_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}</div><p id="lag"></p>`;
+            if(x)h+=`<div class="txartela"><h2>${x.t}</h2><p>${x.q}</p><div class="ik">${x.ik}</div>${x.op?x.op.map(o=>`<button class="lau op">${o}</button>`).join(''):`<input id="er" aria-label="Erantzuna" placeholder="Erantzuna" autocomplete="off"><button id="ok">Egiaztatu</button>`}<p id="msg" role="status"></p><button class="lau" id="pi">Pista bat behar dut</button></div>`;
+            else h+=`<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu zure lagunarekin. Sartu lau zenbakiak: <b>lehenik Kashenak</b>, gero Inyatenak.</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
+            m.innerHTML=h;egoera();
+            const epaitu=v=>{if(v.trim().toUpperCase()!==(x?x.a.trim().toUpperCase():DET.kash.kodea+DET.inyat.kodea)){msg.textContent='Ia-ia! Saiatu berriro.';return}
+                if(x){n++;pista=0;gorde(nor,n)}else{amaitu=1;gorde(nor+'-fin',1)}marraztu();eguneratu()};
+            const msg=document.getElementById('msg'),ok=document.getElementById('ok'),er=document.getElementById('er'),pi=document.getElementById('pi');
+            if(ok){ok.onclick=()=>epaitu(er.value);er.onkeydown=e=>{if(e.key=='Enter')ok.click()}}
+            m.querySelectorAll('.op').forEach(b=>b.onclick=()=>epaitu(b.textContent));
+            if(pi)pi.onclick=()=>{msg.textContent='💡 '+x.p[pista];pista=Math.min(pista+1,2)}}
+        marraztu();eguneratu();setInterval(eguneratu,8000);
     })();
-</script>
-</body>
-</html>
+</script></body></html>
