@@ -6,7 +6,7 @@
     "codigo": "47",
     "misiones": [
       {
-        "titulo": "Zuloaren enigma",
+        "titulo": "Asmakizuna",
         "pregunta": "Zenbat eta gehiago kendu, orduan eta handiagoa da. Zer da?",
         "dibujo": "\uD83D\uDD73\uFE0F \uD83E\uDE8F \uD83C\uDF31",
         "respuesta": "Zuloa",
@@ -17,9 +17,9 @@
       },
       {
         "titulo": "Hitz nahasia",
-        "pregunta": "Letra hauek nahastuta daude: L-A-T-I-P-O. Zein hitz sortzen dute? Futbolean erabiltzen da!",
-        "dibujo": "Letra-kuboak airean dantzan, eta erdian baloi bat.",
-        "respuesta": "PILOTA",
+        "pregunta": "Letra hauek nahastuta daude: L-A-T-E-P-O. Zein hitz sortzen dute? Futbolean erabiltzen da!",
+        "dibujo": "\uD83D\uDD20 \uD83C\uDFD0",
+        "respuesta": "PELOTA",
         "pistas": [
           "Lau hanka dituena ez da, baina jo egiten da.",
           "Hasierako letra P da."
@@ -28,7 +28,7 @@
       {
         "titulo": "Zenbaki-erronka",
         "pregunta": "Brawl Starsen partida batean 7 trofeo dituzu. Hurrengo partida irabazi eta 5 gehiago lortzen dituzu, eta ondoren beste batean 2 galtzen dituzu. Zenbat trofeo dituzu?",
-        "dibujo": "Kopa dirdiratsuak ilaran, batzuk gora eta beste batzuk behera doazela.",
+        "dibujo": "\uD83C\uDFC6 \uD83C\uDFC6 \uD83C\uDFC6",
         "respuesta": "10",
         "pistas": [
           "Lehenengo gehitu behar duzu.",
@@ -38,7 +38,7 @@
       {
         "titulo": "Gauean argitzen duena",
         "pregunta": "Gauez zerua argitzen dut, eta forma aldatzen dut egunetik egunera: batzuetan borobila, beste batzuetan 'C' bat. Zer naiz?",
-        "dibujo": "Zeru ilun bat izarrez beteta, eta ilargiaren faseak ilaran.",
+        "dibujo": "\uD83C\uDF0C",
         "respuesta": "Ilargia",
         "pistas": [
           "Lurraren inguruan biratzen dut.",
@@ -48,7 +48,7 @@
       {
         "titulo": "Brawl Stars: hasierako laguna",
         "pregunta": "Brawl Starsen, jokalari berri guztiek hasieran duten borrokalaria da, eta eskopeta batekin tiro egiten du. Nor da?",
-        "dibujo": "Neska bat ile moreekin eta eskopeta handi batekin, irribarretsu.",
+        "dibujo": "\uD83D\uDC69\uD83C\uDFFB \uD83D\uDFE3 \uD83D\uDD2B",
         "respuesta": "Shelly",
         "pistas": [
           "Hasierako borrokalaria da, denek dutena.",
@@ -56,9 +56,9 @@
         ]
       },
       {
-        "titulo": "Pertsona askoren gauza",
+        "titulo": "Pertsona denen gauza",
         "pregunta": "Zurea da, baina besteek zuk baino gehiago erabiltzen dute. Zer da?",
-        "dibujo": "Mutil bat eta inguruan lagunak, denek haren bila deika.",
+        "dibujo": "\uD83D\uDC66\uD83C\uDFFB \uD83D\uDC65 \uD83D\uDDE3\uFE0F",
         "respuesta": "Izena",
         "pistas": [
           "Jaiotzean ematen dizute.",
@@ -68,7 +68,7 @@
       {
         "titulo": "Planeta gorria",
         "pregunta": "Zein planeta da 'gorria' deitua, eta zientzialariek bertan bizitzeko bidaia egiteko asmoa dute?",
-        "dibujo": "Planeta gorri bat, zeruan txiki-txikia, eta ibilgailu txiki bat gainean.",
+        "dibujo": "\uD83D\uDC7D \uD83E\uDE90",
         "respuesta": "Marte",
         "pistas": [
           "Lurretik hurbil dagoen planeta bat da, Eguzkitik laugarrena.",
@@ -77,9 +77,9 @@
       },
       {
         "titulo": "Alderantzizko magia",
-        "pregunta": "Esan alderantziz 'OLATA' hitza. Zein hitz berria sortzen da?",
-        "dibujo": "Olatu bat, ispilu baten aurrean, bere isla alderantziz ikusten.",
-        "respuesta": "ATALO",
+        "pregunta": "Esan alderantziz 'UTALO' hitza. Zein hitz berria sortzen da?",
+        "dibujo": "⛵",
+        "respuesta": "OLATU",
         "pistas": [
           "Atzetik aurrera irakurri behar duzu.",
           "Hasierako letra A da."
@@ -88,7 +88,7 @@
       {
         "titulo": "Uda goxoa",
         "pregunta": "Hotza naiz, gozoa naiz, kono batean edo kopa batean jaten nauzu, eta eguzkitan urtzen naiz. Zer naiz?",
-        "dibujo": "Izozki handi bat hiru kolorekin, eta tanta batzuk erortzen.",
+        "dibujo": "\uD83C\uDF66 \uD83C\uDF68 \uD83C\uDF67",
         "respuesta": "Izozkia",
         "pistas": [
           "Udan jaten da, batez ere.",
@@ -97,8 +97,8 @@
       },
       {
         "titulo": "Ura eta bere hiru aurpegiak",
-        "pregunta": "Urak hiru egoera ditu: izotza, ura eta lurruna. Zein egoeratan dago ura sendagai batean sartzen dugunean dutxa bero batean ikusten dugun lainoan?",
-        "dibujo": "Dutxa bat, lurrun-hodei bat ispiluan, eta izotz-kubo bat ondoan.",
+        "pregunta": "Urak hiru egoera ditu: izotza, ura eta lurruna. Zein egoeratan dago ura dutxa bero bat hartzen duzunean ikusten den lainoan?",
+        "dibujo": "\uD83D\uDCA7 \uD83E\uDDCA ☁\uFE0F",
         "respuesta": "Lurruna",
         "pistas": [
           "Beroak ura aldatzen du.",
