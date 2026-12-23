@@ -33,7 +33,7 @@
             const x=d.misio[n];
             let h=`<h1>${d.ikur} ${d.izena} detektibea</h1><div class="bidea">${d.misio.map((_,i)=>`<i class="${i<n?'on':''}"></i>`).join('')}</div><p id="lag"></p>`;
             if(x)h+=`<div class="txartela"><h2>${x.t}</h2><p>${x.q}</p><div class="ik">${x.ik}</div>${x.op?x.op.map(o=>`<button class="lau op">${o}</button>`).join(''):`<input id="er" aria-label="Erantzuna" placeholder="Erantzuna" autocomplete="off"><button id="ok">Egiaztatu</button>`}<p id="msg" role="status"></p><button class="lau" id="pi">Pista bat behar dut</button></div>`;
-            else h+=`<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu zure lagunarekin. Sartu lau zenbakiak: <b>lehenik Kashenak</b>, gero Inyatenak.</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
+            else h+=`<div class="txartela"><p>Zure kode zatia:</p><div class="kodea">${d.kodea}</div><p>Elkartu ${DET[nor=='kash'?'inyat':'kash'].izena}ekin. Sartu lau zenbakiak: <b>lehenik Kashenak</b>, gero Inyatenak.</p><input id="er" inputmode="numeric" maxlength="4" aria-label="Kodea"><button id="ok">Ireki kutxa</button><p id="msg" role="status"></p></div>`;
             m.innerHTML=h;egoera();
             const epaitu=v=>{if(v.trim().toUpperCase()!==(x?x.a.trim().toUpperCase():DET.kash.kodea+DET.inyat.kodea)){msg.textContent='Ia-ia! Saiatu berriro.';return}
                 if(x){n++;pista=0;gorde(nor,n)}else{amaitu=1;gorde(nor+'-fin',1)}marraztu();eguneratu()};
