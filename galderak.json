@@ -113,99 +113,103 @@
     "codigo": "29",
     "misiones": [
       {
-        "titulo": "Desfile sekretua",
-        "pregunta": "Zer dator ondoren? Aukeratu.",
-        "dibujo": "👗👟👟👒👗👟👟 ?",
-        "respuesta": "👒",
-        "opciones": [
-          "👗",
-          "👟",
-          "👒"
-        ],
+        "titulo": "Main character energy",
+        "pregunta": "Zerbait badut ispiluan begiratzen duzunean zure ondoan agertzen dena, baina ez du hitzik egiten. Zer da?",
+        "dibujo": "🪞 ✨ 😎",
+        "respuesta": "Islada",
         "pistas": [
-          "Segida errepikatu egiten da.",
-          "Lau jantziko taldea da.",
-          "Buruan janzten da."
+          "Beira edo ur bare baten beharra dauka agertzeko.",
+          "Zure mugimendu berberak egiten ditu, baina alderantziz."
         ]
       },
       {
-        "titulo": "Pasarela",
-        "pregunta": "Jantzi hiru osagarri, egin desfilea pasilloan joan-etorri bi aldiz eta egin 10 salto.",
-        "dibujo": "🧢🧣🕶️",
-        "respuesta": "Eginda ✅",
-        "opciones": [
-          "Eginda ✅"
-        ],
+        "titulo": "DBHko lehen eguna",
+        "pregunta": "DBHn ikasgai berriak dituzu, eta guztiak antolatzeko ezinbestekoa da: astelehenetik ostiralera esaten dizu zer dagoen hurrengo orduan. Zer da?",
+        "dibujo": "📅 🎒 🔔",
+        "respuesta": "Ordutegia",
         "pistas": [
-          "Lasai, egin zure erritmoan.",
-          "Heldu bati eskatu laguntza.",
-          "Bukatzean, sakatu Eginda."
+          "Zure motxilan edo mugikorrean gordetzen duzu.",
+          "Jakingo bazenu noiz den patioa, hau begiratuko zenuke."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Gauean burua nire gainean jartzen duzu. Begiratu nire azpian. Bilatu txartela eta idatzi hitza.",
-        "dibujo": "🔎",
-        "respuesta": "UNTXIA",
+        "titulo": "Estilo-anagrama",
+        "pregunta": "Letra hauek nahastuta daude: T-I-O-U-F-T. Zein hitz sortzen dute? Sareetan asko erabiltzen da egunaren looka deskribatzeko.",
+        "dibujo": "🔤 👗 👟",
+        "respuesta": "OUTFIT",
         "pistas": [
-          "Logelan dago.",
-          "Biguna da.",
-          "Burkoa da."
+          "Arropen, oinetakoen eta osagarrien konbinazioa da.",
+          "O letraz hasten da eta ingelesetik dator."
         ]
       },
       {
-        "titulo": "Oilategiko kontuak",
-        "pregunta": "4 oilo daude eta bakoitzak 2 arrautza jarri ditu. Zenbat arrautza guztira?",
-        "dibujo": "🐔🐔🐔🐔",
-        "respuesta": "8",
+        "titulo": "Kalkulu azkarra (rebajak)",
+        "pregunta": "30 € balio duen sudadera bat ikusi duzu, eta %20ko deskontua du. Zenbat ordainduko duzu azkenean?",
+        "dibujo": "🏷️ 💸 🛍️",
+        "respuesta": "24 €",
         "pistas": [
-          "2 + 2 + …",
-          "Lau aldiz bi.",
-          "4 × 2"
+          "Lehenengo kalkulatu 30 euroren %10 (3 €).",
+          "Biderkatu bi aldiz deskontua (6 €) eta kendu hasierako prezioari."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Lau hanka ditut baina ez naiz ibiltzen. Nire gainean esertzen zara. Bilatu txartela eta idatzi hitza.",
-        "dibujo": "🔎",
-        "respuesta": "ASTOA",
+        "titulo": "Asmakizun dotorea",
+        "pregunta": "Beti aurrera noa, inoiz ez naiz atzera itzultzen, eta batzuetan esaten duzu 'ezin dut sinetsi zein berandu den' orrazten ari zarenean. Zer naiz?",
+        "dibujo": "⏳ 💅 ✨",
+        "respuesta": "Denbora",
         "pistas": [
-          "Etxean bat baino gehiago daude.",
-          "Mahaiaren ondoan egoten da.",
-          "Aulkia da. Begiratu azpian."
+          "Erlojuek neurtzen naute, baina ez nau inork gelditzen.",
+          "DBHn orduak azkarregi edo motelegi pasatzen dira nirekin."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Niri begiratzen didazunean, zeure burua ikusten duzu. Bilatu nire ondoan eta idatzi txarteleko hitza.",
-        "dibujo": "🔎",
-        "respuesta": "ARDIA",
+        "titulo": "Sekretuaren kutxa",
+        "pregunta": "Pasiloko zure espazio pribatua da: kandadu edo kode batekin ixten da, eta bertan liburuak eta motxila kabitzen dira. Zer da?",
+        "dibujo": "🔐 🚪 📚",
+        "respuesta": "Takila",
         "pistas": [
-          "Jantzita nola zauden ikusteko erabiltzen da.",
-          "Komunean edo logelan egoten da.",
-          "Ispilua da."
+          "Institutuko pasilloetan egoten da lerrokatuta.",
+          "Euskaraz 'taquilla' esaten zaionaren sinonimo ohiko bat da."
         ]
       },
       {
-        "titulo": "Ezkutuko txartela",
-        "pregunta": "Etxera sartzeko ireki behar nauzu. Bilatu txartela eta idatzi hitza.",
-        "dibujo": "🔎",
-        "respuesta": "AHUNTZA",
+        "titulo": "Alderantzizko hitza",
+        "pregunta": "Irakurri hitz hau atzetik aurrera: 'DNERT'. Zein hitz agertzen da? Modan dagoen zerbait da.",
+        "dibujo": "🔄 👑 📱",
+        "respuesta": "TREND",
         "pistas": [
-          "Heldulekua dut.",
-          "Sarreran nago.",
-          "Sarrerako atea da."
+          "T letraz hasten da atzetik aurrera irakurrita.",
+          "Bideo bat askok errepikatzen dutenean deitzen zaio."
         ]
       },
       {
-        "titulo": "Hizki nahasiak",
-        "pregunta": "Ordenatu hizkiak. Baserriko animalia bat da, eta arrautzak jartzen ditu.",
-        "dibujo": "L A O I O",
-        "respuesta": "OILOA",
+        "titulo": "Bip-bip! Abisua",
+        "pregunta": "Zure estiloa beti txukun mantentzen duzu, eta badago gauza bat distira egiten duena zure ilean edo lepoan. Zer da?",
+        "dibujo": "💎 👂 💫",
+        "respuesta": "Belarritakoa",
         "pistas": [
-          "O hizkiaz hasten da.",
-          "OI…",
-          "OILO…"
+          "Bikoteka erabiltzen da gehienetan.",
+          "Urrezkoa, zilarrezkoa edo koloretakoa izan daiteke."
+        ]
+      },
+      {
+        "titulo": "Logika eta drama",
+        "pregunta": "Hirukote batean, A-k B baino altuagoa dela dio, B-k C baino altuagoa dela dio, eta C-k ez du ezer esaten. Nor da altuena?",
+        "dibujo": "📐 👠 🧠",
+        "respuesta": "A",
+        "pistas": [
+          "Ordenatu hiru letrak handienetik txikienera.",
+          "Lehenengo hizkia da."
+        ]
+      },
+      {
+        "titulo": "Azken ukitua",
+        "pregunta": "Ez da ikusten, ez da ukitzen, baina gelan sartzean jendeak nabaritzen du: usain goxokoa da. Zer da?",
+        "dibujo": "🌸 🌬️ 🖤",
+        "respuesta": "Perfumea",
+        "pistas": [
+          "Lepoan edo eskumuturretan botatzen da irten baino lehen.",
+          "Usainarekin lotutako hitza da."
         ]
       }
     ]
