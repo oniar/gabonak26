@@ -180,11 +180,20 @@
             } catch {
             }
         };
-        if (d && q.get('berria')) {
-            gorde(nor, 0);
-            gorde(nor + '-fin', 0);
-            q.delete('berria');
-            history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : ''))
+        async function eguneratu() {
+            if (!d) return;
+            const e = await api();
+            if (!e) { egoera(); return }
+            if (e.txanda !== lortu(nor + '-txanda')) {
+                n = 0; pista = 0; amaitu = 0;
+                gorde(nor, 0);
+                gorde(nor + '-fin', 0);
+                gorde(nor + '-txanda', e.txanda);
+                marraztu()
+            }
+            await api({nor, n, txanda: e.txanda});
+            laguna = e[nor == 'kash' ? 'inyat' : 'kash'];
+            egoera()
         }
         let n = d ? lortu(nor) : 0, pista = 0, laguna = null, sync = false, amaitu = d && lortu(nor + '-fin');
 
@@ -266,7 +275,14 @@
                 pista = Math.min(pista + 1, 2)
             }
         }
-
+        if (q.get('berria')) {
+            if (!await api({berria: true})) {
+                m.textContent = 'Ezin izan da berrabiarazi. Saiatu berriro.';
+                return
+            }
+            q.delete('berria');
+            history.replaceState(null, '', location.pathname + (q.toString() ? '?' + q : ''))
+        }
         marraztu();
         eguneratu();
         setInterval(eguneratu, 8000);
