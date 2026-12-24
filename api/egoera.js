@@ -10,6 +10,11 @@ module.exports = async (req, res) => {
     res.setHeader('Cache-Control', 'no-store');
     if (!URL_ || !TOKEN) return res.status(503).json({ errorea: 'Redis konfiguratu gabe' });
     try {
+        if (req.method === 'GET' && req.query && req.query.berria === '1') {
+            await redis(['INCR', 'baserri:txanda']);
+            await redis(['DEL', 'baserri:kash', 'baserri:inyat']);
+            return res.json({ ok: true, mezua: 'Eginda! Hasieratik hasiko dira.' });
+        }
         if (req.method === 'POST') {
             const { nor, n, txanda, berria } = req.body || {};
             if (berria === true) {
