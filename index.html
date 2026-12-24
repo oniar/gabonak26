@@ -227,7 +227,10 @@
             }
             document.body.className = nor;
             if (amaitu) {
-                m.innerHTML = `<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash, DET.inyat].map(x => `<div class="sarrera">🎟️ <b>${SARIA}</b><br>Bisita, animaliekin jolasteko aukera eta amaieran pintxo goxoa!<b><br/> ${x.izena}</b></div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div>`;
+                m.innerHTML = `<h1>Lortu duzue! 🎉</h1><p>Kash eta Inyat, detektibe bikainak zarete.</p>${[DET.kash, DET.inyat].map(x => `<div id="gehituSarrera" class="sarrera">🎟️ <b>${SARIA}</b><br>Bisita, animaliekin jolasteko aukera eta amaieran pintxo goxoa!<b><br/> ${x.izena}</b></div>`).join('')}<div class="ik">🐄🐑🐔🐖🐴</div>`;
+                document.getElementById("gehituSarrera").addEventListener("click", () => {
+                    window.location.href = "./saria.html";
+                });
                 return;
             }
             const x = d.misio[n];
